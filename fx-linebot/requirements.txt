@@ -1,7 +1,0 @@
-gradio>=5.50,<6
-gspread>=6.1
-beautifulsoup4>=4.12
-pandas>=2.2
-requests>=2.31
-line-bot-sdk>=3.14
-uvicorn>=0.30
